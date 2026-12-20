@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rone Estofados | Sofás sob medida em Rio Quente e Caldas Novas</title>
+<meta name="description" content="Fabricação de sofás sob medida, sofás de canto e sofás-cama em Rio Quente e Caldas Novas, Goiás. Solicite seu orçamento à Rone Estofados.">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+<script defer src="modelo.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M4 17A9.6 9.6 0 1 1 7 20.2L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.7c.5-.2 1-.2 1.2.3l1 2.4q.2.4-.9 1.5c.7 1.6 2.1 2.9 3.9 3.6l1-1.2q.3-.4.8-.1l2.4 1.1c.6.4 0 2.1-.7 2.5-3.5 2.3-10-4-10-7.2Q6.6 7.8 8 6.7"/></symbol>
+</svg>
+<main>
+<section id="inicio" aria-label="Destaques" aria-roledescription="carrossel">
+<div id="slides"></div>
+<header>
+<a class="logo" href="#inicio" aria-label="Rone Estofados"></a>
+<nav id="menu"><a href="#modelos">Modelos</a><a href="#cama">Sofá-cama 3D</a><a href="#medida">Sob medida</a></nav>
+<a class="pill outline" href="#orcamento"><svg><use href="#zap"/></svg>Orçamento</a>
+<button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu">☰</button>
+</header>
+<div class="intro">
+<div class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 4-8 12-8-8-8-12a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.6"/></svg> Rio Quente e Caldas Novas, GO</div>
+<h1>Sofás sob<br>medida</h1>
+<p>Da escolha do tecido ao tamanho de cada módulo, fabricamos seu sofá para o espaço que você tem.</p>
+<a class="pill" href="#modelos">Conheça os modelos <svg><use href="#arrow"/></svg></a>
+</div>
+<div class="bar">
+<div class="controls">
+<button id="prev" aria-label="Foto anterior"><svg><use href="#arrow"/></svg></button>
+<button id="next" aria-label="Próxima foto"><svg><use href="#arrow"/></svg></button>
+<span id="number"></span><i aria-hidden="true"><b></b></i><span id="total"></span>
+<button id="autoplay" aria-label="Pausar fotos">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4l13 8-13 8z"/></svg>
+</button>
+</div>
+<a href="#modelos" class="down">Role para explorar <svg><use href="#arrow"/></svg></a>
+<div id="thumbs"></div></div>
+</section>
+<section id="modelos" class="wrap">
+<h2>Escolha seu modelo</h2>
+<div id="gallery"></div>
+</section>
+<section id="cama">
+<div class="sticky">
+<div><h2>Do sofá à cama</h2><p>Role a página para abrir o sofá-cama.</p></div>
+<div id="stage" role="img" aria-label="Demonstração ilustrativa em três dimensões do sofá-cama"></div>
+<div class="track"><span>Sofá</span><progress id="meter" max="1" value="0"></progress><span>Cama</span></div>
+<small>Modelo 3D ilustrativo</small>
+<a href="#medida">Pular demonstração ↓</a>
+</div>
+</section>
+<section id="medida" class="wrap split">
+<figure class="detail-frame"><img alt="Detalhe de acabamento do estofado" loading="lazy" id="detail"></figure>
+<div><h2>Seu sofá,<br>suas medidas</h2>
+<details open><summary>Espaço e circulação</summary><p>Meça a parede e a distância até o móvel da frente. Se quiser um sofá-cama, reserve espaço para a abertura completa.</p></details>
+<details><summary>Formato e posição</summary><p>Para um sofá de canto, indique o lado mais comprido olhando de frente para o sofá. Uma foto da sala ajuda a explicar a posição.</p></details>
+<details><summary>Tecido e acabamento</summary><p>Conte quais cores combinam com sua sala e como você usa o sofá no dia a dia. Assim podemos sugerir tecidos e acabamentos para seu projeto.</p></details>
+</div></section>
+<section id="orcamento" class="wrap split"><div><h2>Solicite um<br>orçamento</h2><p>Atendemos Rio Quente e Caldas Novas, em Goiás.</p><a id="phone"></a></div>
+<form><label>Modelo<select id="type"></select></label>
+<label>Cidade<select id="city"><option>Rio Quente</option><option>Caldas Novas</option></select></label>
+<label>Medidas e preferências (opcional)<textarea id="notes" maxlength="600" placeholder="Ex. 2,40 m de largura, tecido bege, canto à esquerda"></textarea></label>
+<button class="pill"><svg><use href="#zap"/></svg>Continuar no WhatsApp</button>
+<small>Você pode revisar a mensagem e anexar fotos antes de enviar.</small>
+</form></section>
+</main>
+<footer><a class="logo" href="#inicio" aria-label="Rone Estofados"></a><a href="#inicio">Voltar ao topo ↑</a></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Fechar">×</button><img id="large" alt=""><div><h3 id="title"></h3><p id="desc"></p><a class="pill" href="#orcamento" id="choose">Orçar este modelo <svg><use href="#arrow"/></svg></a></div></dialog>
+</body></html>
